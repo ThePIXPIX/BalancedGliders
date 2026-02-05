@@ -1,0 +1,10 @@
+{
+  "name": "BalancedGliders",
+  "version_number": "0.8.1",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "Yep, jump off mountains and soar like Enshrouded. Balanced server cooldowns and leaderboards that turn every cliff, peak, and tower into a friendly competition - powered by IBelieveICanFly and the legendary Yggdrah.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202",
+    "Yggdrah-IBelieveICanFly-1.0.2"
+  ]
+}
